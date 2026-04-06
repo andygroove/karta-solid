@@ -1,0 +1,26 @@
+{
+  "name": "SOLID Security — Karta Zgłoszenia",
+  "short_name": "SOLID Karta",
+  "description": "Offline formularz Karty Zgłoszenia JWF 59ii dla Centrum Monitorowania Alarmów",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111318",
+  "theme_color": "#111318",
+  "orientation": "portrait",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

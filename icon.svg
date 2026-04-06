@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#111318"/>
+  <rect x="40" y="40" width="432" height="432" rx="64" fill="#1e2230" stroke="#2a3148" stroke-width="8"/>
+  <text x="256" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="120" fill="#e8c547">SOLID</text>
+  <text x="256" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-weight="600" font-size="48" fill="#9098b5">KARTA</text>
+  <rect x="120" y="350" width="272" height="8" rx="4" fill="#2a3148"/>
+  <text x="256" y="410" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" fill="#525a78">SECURITY</text>
+</svg>
